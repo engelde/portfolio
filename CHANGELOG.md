@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.8.4](https://github.com/engelde/portfolio/compare/v1.8.3...v1.8.4) (2026-12-22)
+
+
+### 📦 Build System
+
+* **deps:** bump semver from 7.8.5 to 7.8.6 in the npm_and_yarn group across 1 directory ([69258ef](https://github.com/engelde/portfolio/commit/69258efde038966fa827fab59f1e55bca086a3d1))
+
 ## [1.8.3](https://github.com/engelde/portfolio/compare/v1.8.2...v1.8.3) (2026-12-16)
 
 
