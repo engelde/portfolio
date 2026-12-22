@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.8.3](https://github.com/engelde/portfolio/compare/v1.8.2...v1.8.3) (2026-12-16)
+
+
+### 📦 Build System
+
+* **deps:** bump dompurify ([fa56547](https://github.com/engelde/portfolio/commit/fa56547c61bb4253c51362eec9d21f3c523a06e5))
+* **deps:** bump dompurify from 3.4.17 to 3.5.1 in the npm_and_yarn group across 1 directory ([7db7053](https://github.com/engelde/portfolio/commit/7db70537eaf05afb2c10f70278531c4e040d0213))
+* **deps:** bump the npm_and_yarn group across 1 directory with 3 updates ([755be4b](https://github.com/engelde/portfolio/commit/755be4bc89ced52c5eee0968009729bf1d62e4cf))
+* **deps:** bump the npm_and_yarn group across 1 directory with 3 updates ([1742869](https://github.com/engelde/portfolio/commit/174286986a405532bb330d7321d5288acfed1069))
+
 ## [1.8.2](https://github.com/engelde/portfolio/compare/v1.8.1...v1.8.2) (2026-10-28)
 
 
