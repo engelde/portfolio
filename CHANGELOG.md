@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.8.5](https://github.com/engelde/portfolio/compare/v1.8.4...v1.8.5) (2026-12-22)
+
+
+### 📦 Build System
+
+* **deps:** bump es-toolkit from 1.52.0 to 1.54.0 in the npm_and_yarn group across 1 directory ([a01541e](https://github.com/engelde/portfolio/commit/a01541eed4528da2f927a7169910a3a13ec282d5))
+
 ## [1.8.4](https://github.com/engelde/portfolio/compare/v1.8.3...v1.8.4) (2026-12-22)
 
 
