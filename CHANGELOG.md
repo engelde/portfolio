@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.8.6](https://github.com/engelde/portfolio/compare/v1.8.5...v1.8.6) (2026-12-22)
+
+
+### 📝 Documentation
+
+* remove git hooks section from readme ([ea865ad](https://github.com/engelde/portfolio/commit/ea865ad2a14c5515d5939bc96c6c18c56c193f3b))
+* remove git hooks section from readme ([345f2c4](https://github.com/engelde/portfolio/commit/345f2c493de687c3629041af46e7d22ad3d5c354))
+
+
+### 💄 Styling
+
+* fix lefthook config formatting ([9f276b8](https://github.com/engelde/portfolio/commit/9f276b897eca433626a07997001a63398dfdacef))
+
 ## [1.8.5](https://github.com/engelde/portfolio/compare/v1.8.4...v1.8.5) (2026-12-22)
 
 
