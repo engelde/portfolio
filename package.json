@@ -29,7 +29,7 @@
     "@fireworks-js/react": "^2.10.8",
     "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
-    "motion": "^14.14.0",
+    "motion": "^15.0.3",
     "next": "^16.4.6",
     "posthog-js": "^1.455.4",
     "react": "^19.3.1",
